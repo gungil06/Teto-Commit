@@ -95,14 +95,14 @@ Before development, we will agree on branch selection, merge-commit handling, au
 *Proposed folder structure*
 
 ```text
-tetocommit/
+Teto-Commit/
     app.py
     requirements.txt
     README.md
     LICENSE
     .gitignore
 
-    core/
+    tetocommit/
         __init__.py
         models.py
         collector.py
@@ -111,14 +111,10 @@ tetocommit/
         metrics.py
         benchmark.py
         exporter.py
-
-    dashboard/
-        __init__.py
-        layout.py
-        callbacks.py
         charts.py
 
     tests/
+        test_models.py
         test_collector.py
         test_analyzer.py
         test_workers.py
@@ -130,13 +126,14 @@ tetocommit/
         .gitkeep
 
     docs/
+        prd.md
         project-plan.md
         architecture.md
         experiment-results.md
         report.md
 ```
 
-`app.py` launches the interface. Business logic stays in `core/`, while dashboard layout and callbacks stay in `dashboard/`. Analyzed repositories remain outside the application folder.
+`app.py` launches the Dash interface (thin layout and callbacks). Core processing, metrics, export, and Plotly chart builders live in `tetocommit/`. Analyzed repositories remain outside the application folder.
 
 *Group assignments*
 
