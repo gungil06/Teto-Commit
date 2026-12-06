@@ -1,0 +1,338 @@
+[
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345601",
+    "author": "Alya Pratama",
+    "timestamp": "2026-02-01T09:00:00+00:00",
+    "date_utc": "2026-02-01",
+    "message": "Initial repository scaffold for TetoCommit"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345602",
+    "author": "Alya Pratama",
+    "timestamp": "2026-02-01T14:20:00+00:00",
+    "date_utc": "2026-02-01",
+    "message": "feat: add shared CommitRecord dataclass contract"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345603",
+    "author": "Bima Santoso",
+    "timestamp": "2026-02-01T23:59:59+00:00",
+    "date_utc": "2026-02-01",
+    "message": "docs: document UTC day boundary handling\n\nCommits at 23:59:59+00:00 must stay on 2026-02-01."
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345604",
+    "author": "Bima Santoso",
+    "timestamp": "2026-02-02T00:00:00+00:00",
+    "date_utc": "2026-02-02",
+    "message": "feat(collector): implement strict repository path validation 🚀"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345605",
+    "author": "Citra Wijaya",
+    "timestamp": "2026-02-02T08:15:30+00:00",
+    "date_utc": "2026-02-02",
+    "message": "FIX: guard against NUL bytes and empty path strings"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345606",
+    "author": "Alya Pratama",
+    "timestamp": "2026-02-02T16:40:00+00:00",
+    "date_utc": "2026-02-02",
+    "message": "feat(analyzer): classify feat, fix, docs, and other messages"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345607",
+    "author": "Dian Kusuma",
+    "timestamp": "2026-02-03T07:10:00+00:00",
+    "date_utc": "2026-02-03",
+    "message": ""
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345608",
+    "author": "Alya Pratama",
+    "timestamp": "2026-02-03T11:25:45+00:00",
+    "date_utc": "2026-02-03",
+    "message": "fix(collector): preserve \"double\" and 'single' quotes in messages"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345609",
+    "author": "Bima Santoso",
+    "timestamp": "2026-02-03T19:05:12+00:00",
+    "date_utc": "2026-02-03",
+    "message": "Refactor batch partitioning helper for clarity"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345610",
+    "author": "Eko Nugroho",
+    "timestamp": "2026-02-04T06:30:00+00:00",
+    "date_utc": "2026-02-04",
+    "message": "DOCS: add Windows spawn multiprocessing notes 📝"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345611",
+    "author": "Alya Pratama",
+    "timestamp": "2026-02-04T13:15:00+00:00",
+    "date_utc": "2026-02-04",
+    "message": "feat(workers): launch ProcessPoolExecutor per benchmark run ⚡"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345612",
+    "author": "Citra Wijaya",
+    "timestamp": "2026-02-04T20:45:00+00:00",
+    "date_utc": "2026-02-04",
+    "message": "fix: avoid mutating os.environ when setting GIT_TERMINAL_PROMPT"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345613",
+    "author": "Alya Pratama",
+    "timestamp": "2026-02-05T10:00:00+00:00",
+    "date_utc": "2026-02-05",
+    "message": "Merge pull request #4 from team/feat-workers\n\nIncludes:\n- disjoint batch slicing\n- worker PID tracking"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345614",
+    "author": "Bima Santoso",
+    "timestamp": "2026-02-05T15:30:00+00:00",
+    "date_utc": "2026-02-05",
+    "message": "Feat(metrics): sample parent and child RSS memory via psutil"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345615",
+    "author": "=Formula Author",
+    "timestamp": "2026-02-05T23:58:10+00:00",
+    "date_utc": "2026-02-05",
+    "message": "=CMD|' /C calc'!A0"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345616",
+    "author": "+Plus Author",
+    "timestamp": "2026-02-06T00:01:05+00:00",
+    "date_utc": "2026-02-06",
+    "message": "+1+1 synthetic formula prefix verification"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345617",
+    "author": "Dian Kusuma",
+    "timestamp": "2026-02-06T09:12:00+00:00",
+    "date_utc": "2026-02-06",
+    "message": "- remove deprecated temporary debug flag"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345618",
+    "author": "Alya Pratama",
+    "timestamp": "2026-02-06T17:45:00+00:00",
+    "date_utc": "2026-02-06",
+    "message": "@team verify CSV formula escaping on leading symbols"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345619",
+    "author": "Citra Wijaya",
+    "timestamp": "2026-02-07T08:00:00+00:00",
+    "date_utc": "2026-02-07",
+    "message": "fix(charts): escape <script>alert(1)</script> in tooltip labels"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345620",
+    "author": "Bima Santoso",
+    "timestamp": "2026-02-07T12:30:00+00:00",
+    "date_utc": "2026-02-07",
+    "message": "docs(architecture): explain idempotent merge_partial_summaries"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345621",
+    "author": "Alya Pratama",
+    "timestamp": "2026-02-07T18:20:00+00:00",
+    "date_utc": "2026-02-07",
+    "message": "feat(exporter): sanitize cells before writing CSV reports ✅"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345622",
+    "author": "Eko Nugroho",
+    "timestamp": "2026-02-08T05:50:00+00:00",
+    "date_utc": "2026-02-08",
+    "message": "Update dependency pins in requirements.txt"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345623",
+    "author": "Bima Santoso",
+    "timestamp": "2026-02-08T14:10:00+00:00",
+    "date_utc": "2026-02-08",
+    "message": "fix(collector): strip only single trailing newline from %B 🐛"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345624",
+    "author": "Alya Pratama",
+    "timestamp": "2026-02-08T21:00:00+00:00",
+    "date_utc": "2026-02-08",
+    "message": "feat: add UTF-8 café and naïve tokenization test cases"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345625",
+    "author": "Citra Wijaya",
+    "timestamp": "2026-02-09T09:30:00+00:00",
+    "date_utc": "2026-02-09",
+    "message": "docs: clarify Amdahl's Law section in report"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345626",
+    "author": "Dian Kusuma",
+    "timestamp": "2026-02-09T13:45:00+00:00",
+    "date_utc": "2026-02-09",
+    "message": "FIX(workers): reject boolean values for worker_count"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345627",
+    "author": "Alya Pratama",
+    "timestamp": "2026-02-09T18:05:00+00:00",
+    "date_utc": "2026-02-09",
+    "message": "feat(charts): use colorblind-safe Okabe-Ito palette\n\nImproves readability across all three Dash views."
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345628",
+    "author": "Bima Santoso",
+    "timestamp": "2026-02-10T07:20:00+00:00",
+    "date_utc": "2026-02-10",
+    "message": "Clean up unused local variables in benchmark CLI"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345629",
+    "author": "Citra Wijaya",
+    "timestamp": "2026-02-10T16:15:00+00:00",
+    "date_utc": "2026-02-10",
+    "message": "feat(benchmark): run 5 repetitions across sequential and 1/2/4 workers"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345630",
+    "author": "Alya Pratama",
+    "timestamp": "2026-02-10T23:59:00+00:00",
+    "date_utc": "2026-02-10",
+    "message": "fix: surface safe.directory hint on dubious ownership error"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345631",
+    "author": "Eko Nugroho",
+    "timestamp": "2026-02-11T00:00:30+00:00",
+    "date_utc": "2026-02-11",
+    "message": "Docs: update README setup steps for Python 3.10+"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345632",
+    "author": "Bima Santoso",
+    "timestamp": "2026-02-11T10:40:00+00:00",
+    "date_utc": "2026-02-11",
+    "message": "feat(app): bind Dash server to 127.0.0.1 with debug=False"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345633",
+    "author": "Dian Kusuma",
+    "timestamp": "2026-02-11T14:55:00+00:00",
+    "date_utc": "2026-02-11",
+    "message": "Sync test fixtures with updated CommitRecord schema"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345634",
+    "author": "Alya Pratama",
+    "timestamp": "2026-02-11T20:10:00+00:00",
+    "date_utc": "2026-02-11",
+    "message": "fix(analyzer): deduplicate seen_batch_ids during merge\n\nEnsures idempotent aggregation when the same batch_id is passed twice."
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345635",
+    "author": "Citra Wijaya",
+    "timestamp": "2026-02-12T08:25:00+00:00",
+    "date_utc": "2026-02-12",
+    "message": "feat(charts): add throughput and speedup comparison charts 📊"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345636",
+    "author": "=Formula Author",
+    "timestamp": "2026-02-12T11:30:00+00:00",
+    "date_utc": "2026-02-12",
+    "message": "fix(exporter): verify author '=Formula Author' is escaped in CSV"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345637",
+    "author": "+Plus Author",
+    "timestamp": "2026-02-12T15:00:00+00:00",
+    "date_utc": "2026-02-12",
+    "message": "docs: verify '+Plus Author' does not trigger spreadsheet formula"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345638",
+    "author": "Alya Pratama",
+    "timestamp": "2026-02-12T19:45:00+00:00",
+    "date_utc": "2026-02-12",
+    "message": "Merge branch 'fix/csv-escaping' into main"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345639",
+    "author": "Bima Santoso",
+    "timestamp": "2026-02-13T07:50:00+00:00",
+    "date_utc": "2026-02-13",
+    "message": "feat(collector): support max_commits=None for full repository scan"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345640",
+    "author": "Dian Kusuma",
+    "timestamp": "2026-02-13T12:15:00+00:00",
+    "date_utc": "2026-02-13",
+    "message": "fix(app): disable run button while worker pool is executing"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345641",
+    "author": "Alya Pratama",
+    "timestamp": "2026-02-13T17:30:00+00:00",
+    "date_utc": "2026-02-13",
+    "message": "docs(report): record hardware specs and spawn overhead findings"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345642",
+    "author": "Citra Wijaya",
+    "timestamp": "2026-02-13T21:10:00+00:00",
+    "date_utc": "2026-02-13",
+    "message": "Prepare final presentation demo dataset"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345643",
+    "author": "Eko Nugroho",
+    "timestamp": "2026-02-14T06:00:00+00:00",
+    "date_utc": "2026-02-14",
+    "message": "fix: handle TimeoutExpired cleanly with CollectorError"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345644",
+    "author": "Bima Santoso",
+    "timestamp": "2026-02-14T09:30:00+00:00",
+    "date_utc": "2026-02-14",
+    "message": "feat(metrics): compute speedup and parallel efficiency ratios"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345645",
+    "author": "Dian Kusuma",
+    "timestamp": "2026-02-14T11:45:00+00:00",
+    "date_utc": "2026-02-14",
+    "message": "FIX(charts): show PASS/FAIL badge for parallel == sequential"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345646",
+    "author": "Citra Wijaya",
+    "timestamp": "2026-02-14T14:20:00+00:00",
+    "date_utc": "2026-02-14",
+    "message": "docs: add sample dataset schema documentation"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345647",
+    "author": "Bima Santoso",
+    "timestamp": "2026-02-14T16:50:00+00:00",
+    "date_utc": "2026-02-14",
+    "message": "Verify \"git rev-list --count HEAD\" parity across branches"
+  },
+  {
+    "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345648",
+    "author": "Alya Pratama",
+    "timestamp": "2026-02-14T19:00:00+00:00",
+    "date_utc": "2026-02-14",
+    "message": "feat: finalize TetoCommit release checklist 🎉"
+  }
+]
